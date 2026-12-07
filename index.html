@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111c26" />
+    <meta name="description" content="一片倒映星核与破碎金环的实时交互镜海。" />
+    <link rel="icon" href="data:," />
+    <title>星辰搁浅的镜海 · Mirror Sea of Stranded Stars</title>
+  </head>
+  <body>
+    <main class="experience">
+      <div id="stage" class="stage" tabindex="0" role="region" aria-label="镜海三维场景" aria-describedby="gestures"></div>
+      <div class="grade" aria-hidden="true"></div>
+      <header class="top">
+        <div class="signature"><span class="sigil" aria-hidden="true"></span><span>MIRROR SEA</span></div>
+        <div class="actions">
+          <button id="reset" type="button" title="重置视角 (R)"><span aria-hidden="true">↺</span><span class="action-label">重置视角</span></button>
+          <button id="fullscreen" type="button" aria-label="全屏" title="全屏 (F)"><span class="corners" aria-hidden="true"></span></button>
+        </div>
+      </header>
+      <section class="intro" aria-labelledby="work-title">
+        <p class="type"><span></span>实时交互艺术</p>
+        <h1 id="work-title">星辰搁浅<br />的镜海</h1>
+        <p lang="en" class="translation">Mirror Sea of<br />Stranded Stars</p>
+      </section>
+      <footer class="bottom">
+        <ul id="gestures" class="gestures">
+          <li><i class="mouse mouse-drag" aria-hidden="true"></i>拖动环视</li>
+          <li><i class="mouse mouse-wheel" aria-hidden="true"></i><span class="desktop-hint">滚轮缩放</span><span class="touch-hint">双指缩放</span></li>
+          <li><i class="ripple" aria-hidden="true"></i>轻点唤起涟漪</li>
+        </ul>
+        <p id="status" class="status" role="status"><span aria-hidden="true"></span>镜海实时渲染</p>
+      </footer>
+      <noscript><p class="error">请启用 JavaScript 进入镜海。</p></noscript>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
